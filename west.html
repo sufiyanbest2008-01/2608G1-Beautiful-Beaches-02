@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="BeautyOfBeaches — discover beautiful beaches around the world by region."
+    />
+    <title>West Coasts | BeautyOfBeaches</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <meta name="theme-color" content="#124d52">
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Poppins:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- shared styles first, then this page's own styles -->
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/zone.css" />
+    <link rel="stylesheet" href="css/west.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="BeautyOfBeaches home">
+        <span class="brand-mark"><img src="images/logo-mark.svg" alt="" width="36" height="40"></span>
+        <span>Beauty<span class="brand-light">Of</span>Beaches</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="north.html" class="nav-link">North</a>
+        <a href="south.html" class="nav-link">South</a>
+        <a href="east.html" class="nav-link">East</a>
+        <a href="west.html" class="nav-link active">West</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-right">
+        <span class="visitor">
+          <span class="visitor-dot"></span>
+          <b id="visitorCount">1,284</b>
+          <small>visitors</small>
+        </span>
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero west-hero">
+        <div class="wrap">
+          <span class="eyebrow light">04 / WESTERN COASTS</span>
+          <h1>Chase the<br /><em>sunset west.</em></h1>
+          <p>Iconic coastlines, ocean drives and golden-hour magic.</p>
+        </div>
+      </section>
+
+      <section class="wrap zone-content">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">COASTAL COLLECTION</span>
+            <h2>Explore the <em>West</em></h2>
+          </div>
+          <span class="count">03 DESTINATIONS</span>
+        </div>
+
+        <div class="destination-grid">
+          <article class="destination">
+            <div class="destination-img">
+              <img
+                src="https://images.unsplash.com/photo-1506953823976-52e1fdc0149a?auto=format&fit=crop&w=900&q=85"
+                alt="California coast"
+                loading="lazy"
+              />
+            </div>
+            <div class="destination-body">
+              <span>USA</span>
+              <h3>Big Sur</h3>
+              <p>
+                California's rugged Pacific edge, where cliffs, coves and
+                coastal roads meet.
+              </p>
+              <button
+                class="detail-btn"
+                data-beach="Big Sur|California, USA|A spectacular stretch of California's Pacific coastline featuring rugged cliffs, scenic beaches, redwoods and iconic ocean viewpoints."
+              >
+                View details <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </article>
+          <article class="destination">
+            <div class="destination-img">
+              <img
+                src="https://i.guim.co.uk/img/media/e257becfec477105123f06f96db4529966b4035c/0_391_6048_3628/master/6048.jpg?width=1200&height=1200&quality=85&auto=format&fit=crop&s=6a3a587e64662d409ef25b3215fb5ac0"
+                alt="Mediterranean beach"
+                loading="lazy"
+              />
+            </div>
+            <div class="destination-body">
+              <span>ITALY</span>
+              <h3>Amalfi Coast</h3>
+              <p>
+                Colorful villages, intimate coves and dramatic Mediterranean
+                views.
+              </p>
+              <button
+                class="detail-btn"
+                data-beach="Amalfi Coast|Italy|A celebrated Mediterranean coastline with cliffside villages, small beaches, scenic roads and striking sea views."
+              >
+                View details <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </article>
+          <article class="destination">
+            <div class="destination-img">
+              <img
+                src="https://images.unsplash.com/photo-1498307833015-e7b400441eb8?auto=format&fit=crop&w=900&q=85"
+                alt="Portugal ocean cliffs"
+                loading="lazy"
+              />
+            </div>
+            <div class="destination-body">
+              <span>PORTUGAL</span>
+              <h3>Praia da Marinha</h3>
+              <p>
+                Golden limestone formations and clear Atlantic water create a
+                postcard-perfect cove.
+              </p>
+              <button
+                class="detail-btn"
+                data-beach="Praia da Marinha|Portugal|An Algarve beach famous for golden limestone formations, clear water and coastal walking paths."
+              >
+                View details <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <a class="next-zone" href="gallery.html"
+          >Next up: <b>The gallery</b> <i class="fa-solid fa-arrow-right"></i
+        ></a>
+      </section>
+    <section class="zone-extra reveal">
+      <div class="wrap">
+        <div class="section-intro">
+          <span class="eyebrow">AT A GLANCE</span>
+          <h2>West zone <em>essentials</em></h2>
+          <p>California, Italy and Portugal pair dramatic cliffs with sheltered coves &mdash; best explored early and on foot.</p>
+        </div>
+        <div class="info-cards" style="--cols:4"><article class="info-card"><i class="fa-solid fa-calendar-days"></i><span class="label">BEST TIME</span><h3>May to September</h3><p>Warm, settled weather and long evenings along the coast.</p></article><article class="info-card"><i class="fa-solid fa-water"></i><span class="label">WATER &amp; WEATHER</span><h3>Refreshing</h3><p>Pacific and Atlantic water is cool; the Mediterranean warms through the summer.</p></article><article class="info-card"><i class="fa-solid fa-tree"></i><span class="label">KNOWN FOR</span><h3>Cliffs &amp; coves</h3><p>Winding coastal roads, colourful villages and golden limestone.</p></article><article class="info-card"><i class="fa-solid fa-shoe-prints"></i><span class="label">PACK</span><h3>Sturdy shoes</h3><p>Steps, cliff paths and pebbly coves all call for good footwear.</p></article></div>
+      </div>
+    </section>
+
+    <section class="zone-extra alt reveal">
+      <div class="wrap visit-layout">
+        <div class="visit-photo" style="background-image:url('https://images.unsplash.com/photo-1473116763249-2ffaa01cf1cb?auto=format&fit=crop&w=900&q=85')" role="img" aria-label="West zone coastline"><span>WEST ZONE</span></div>
+        <div>
+          <div class="section-intro" style="margin-bottom:28px">
+            <span class="eyebrow">PLAN YOUR VISIT</span>
+            <h2>Three tips for the <em>West</em></h2>
+          </div>
+          <ol class="tip-list"><li><b>Check roads and ferries</b><span>Scenic coastal roads such as Big Sur&rsquo;s Highway 1 can close, and summer traffic on the Amalfi Coast is heavy. Ferries can be a calmer option.</span></li><li><b>Stay back from cliff edges</b><span>Coastal cliffs, including those in the Algarve, can be unstable. Keep to marked paths and viewpoints.</span></li><li><b>Arrive early</b><span>Popular coves fill up by midday in summer. Early mornings are quieter and cooler.</span></li></ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="zone-extra reveal">
+      <div class="wrap">
+        <div class="section-intro">
+          <span class="eyebrow">KEEP EXPLORING</span>
+          <h2>Other <em>zones</em></h2>
+        </div>
+        <div class="other-zones"><a class="zone-link" href="north.html" style="--tint:#2b7bb5"><small>EXPLORE</small><h3>North zone</h3><p>Rugged shores &amp; cool-water escapes</p><i class="fa-solid fa-arrow-right"></i></a><a class="zone-link" href="south.html" style="--tint:#d98a1f"><small>EXPLORE</small><h3>South zone</h3><p>Wide sands &amp; sculpted coastlines</p><i class="fa-solid fa-arrow-right"></i></a><a class="zone-link" href="east.html" style="--tint:#168b84"><small>EXPLORE</small><h3>East zone</h3><p>Island gems &amp; vibrant reefs</p><i class="fa-solid fa-arrow-right"></i></a></div>
+      </div>
+    </section>
+
+    </main>
+
+    <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <h3>Beauty-Of-Beaches</h3>
+          <p>Discover the beauty of Pakistan's coastline. Explore beaches, coastal destinations and responsible travel information.</p>
+        </div>
+        <nav class="footer-col" aria-label="Explore">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="travel-guides.html">Travel Guides</a></li>
+            <li><a href="sitemap.html">Site Map</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Zones">
+          <h3>Zones</h3>
+          <ul>
+            <li><a href="east.html">East Zone</a></li>
+            <li><a href="north.html">North Zone</a></li>
+            <li><a href="west.html">West Zone</a></li>
+            <li><a href="south.html">South Zone</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <small>&copy; <span id="year"></span> Beauty-Of-Beaches. All Rights Reserved.</small>
+      </div>
+    </div>
+  </footer>
+
+    <div class="ticker">
+      <div class="ticker-track" id="tickerText">
+        🌊 BEAUTY OF BEACHES · DISCOVER · EXPLORE · PROTECT OUR OCEANS ·
+      </div>
+    </div>
+
+    <!-- Chat assistant -->
+    <button
+      class="chat-fab"
+      id="chatFab"
+      aria-label="Open beach assistant"
+      aria-expanded="false"
+    >
+      <i class="fa-solid fa-comment-dots"></i>
+    </button>
+
+    <aside
+      class="chat-widget"
+      id="chatWidget"
+      aria-label="Beach assistant"
+      hidden
+    >
+      <div class="chat-header">
+        <div class="bot-avatar"><i class="fa-solid fa-umbrella-beach"></i></div>
+        <div>
+          <b>Beach Buddy</b>
+          <small>BeautyOfBeaches assistant</small>
+        </div>
+        <button id="chatClose" aria-label="Close chat">×</button>
+      </div>
+
+      <div class="chat-body" id="chatBody">
+        <div class="bot-bubble">
+          Hey beach lover! 🌴 I'm Beach Buddy. Ask me about beach zones,
+          destinations, travel tips or this website.
+        </div>
+        <div class="quick-questions">
+          <button>Show me beach zones</button>
+          <button>Travel tips</button>
+          <button>How can I give feedback?</button>
+        </div>
+      </div>
+
+      <form class="chat-input" id="chatForm">
+        <input
+          id="chatMessage"
+          placeholder="Ask me anything..."
+          autocomplete="off"
+          aria-label="Your message"
+        />
+        <button aria-label="Send">
+          <i class="fa-solid fa-paper-plane"></i>
+        </button>
+      </form>
+    </aside>
+
+    <!-- Beach details popup -->
+    <div class="modal" id="detailModal" hidden>
+      <div class="modal-card">
+        <button class="modal-close" id="modalClose" aria-label="Close">
+          ×
+        </button>
+        <span class="eyebrow" id="modalPlace"></span>
+        <h2 id="modalTitle"></h2>
+        <p id="modalDescription"></p>
+        <div class="download-actions"><button class="btn btn-dark" id="downloadDetails" type="button">Download PDF <i class="fa-solid fa-file-pdf"></i></button><button class="btn btn-dark" id="downloadDoc" type="button">Download DOC <i class="fa-solid fa-file-word"></i></button></div>
+        <p class="modal-hint">
+          Download a PDF guide or a Word-compatible DOC document for this beach.
+        </p>
+      </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="js/zone.js"></script>
+  </body>
+</html>

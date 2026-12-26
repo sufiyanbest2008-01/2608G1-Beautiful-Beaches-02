@@ -1,0 +1,9 @@
+/* =========================================================
+   east.css — east.html only (zone.css holds the shared layout)
+   ========================================================= */
+
+:root { --accent: #168b84; }
+
+.east-hero {
+  background-image: url("https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=1800&q=85");
+}

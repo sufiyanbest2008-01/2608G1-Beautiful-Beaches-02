@@ -1,0 +1,192 @@
+/* =========================================================
+   about.css — about.html only
+   ========================================================= */
+
+.about-hero {
+  background-image: url("https://images.unsplash.com/photo-1498307833015-e7b400441eb8?auto=format&fit=crop&w=1800&q=85");
+}
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  align-items: center;
+  gap: 90px;
+  padding: 80px 0;
+}
+
+.about-text p {
+  font-size: 15px;
+  line-height: 1.95;
+  color: #637975;
+}
+.about-text h2 { margin-bottom: 25px; }
+
+/* ---------- Photo with floating badges ---------- */
+.about-visual {
+  position: relative;
+  max-width: 480px;
+  justify-self: center;
+}
+
+.about-visual > img {
+  width: 100%;
+  height: 420px;
+  display: block;
+  object-fit: cover;
+  border-radius: 200px 200px var(--radius) var(--radius); /* arch shape */
+  box-shadow: var(--shadow-lift);
+}
+
+.about-badge {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 13px 18px;
+  border-radius: 50px;
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(23, 59, 64, .15);
+  animation: float 5s ease-in-out infinite;
+}
+
+.about-badge i {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--mint);
+  color: var(--teal);
+  font-size: 15px;
+}
+
+.about-badge b { display: block; font-size: 13px; }
+.about-badge span { display: block; margin-top: 2px; font-size: 11px; color: #788985; }
+
+.badge-top    { top: 40px;  right: -34px; }
+.badge-bottom { bottom: 30px; left: -34px; animation-delay: -2.5s; }
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-9px); }
+}
+
+.about-tag {
+  position: absolute;
+  left: 50%;
+  top: -14px;
+  transform: translateX(-50%);
+  padding: 9px 16px;
+  border-radius: 50px;
+  background: var(--sun);
+  color: #173b40;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  white-space: nowrap;
+}
+
+/* ---------- Site map ---------- */
+.sitemap {
+  padding: 55px 0 90px;
+  border-top: 1px solid var(--line);
+}
+.sitemap h2 { margin-bottom: 30px; }
+
+.sitemap-links {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.sitemap-links a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px;
+  border-radius: 10px;
+  background: #eff5ef;
+  font-size: 13px;
+  font-weight: 700;
+  transition: background .2s, color .2s, transform .2s;
+}
+.sitemap-links a:hover {
+  background: var(--mint);
+  color: var(--teal-dark);
+  transform: translateY(-3px);
+}
+
+@media (max-width: 980px) {
+  .about-content { gap: 50px; }
+}
+
+@media (max-width: 760px) {
+  .about-content { grid-template-columns: 1fr; padding: 60px 0; }
+  .badge-top    { right: -10px; }
+  .badge-bottom { left: -10px; }
+  .sitemap-links { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 480px) {
+  .about-visual > img { height: 340px; }
+}
+
+
+/* =========================================================
+   Extra about-page sections: principles, process, CTA
+   ========================================================= */
+
+.about-values { padding: 80px 0; background: #fff; }
+
+.process { padding: 85px 0 70px; }
+
+.process-steps {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+  counter-reset: step;
+}
+/* line that links the steps together */
+.process-steps::before {
+  content: "";
+  position: absolute;
+  left: 8%;
+  right: 8%;
+  top: 28px;
+  height: 2px;
+  background: repeating-linear-gradient(90deg, #b9d9cd 0 8px, transparent 8px 16px);
+}
+
+.step {
+  position: relative;
+  text-align: center;
+  counter-increment: step;
+}
+.step::before {
+  content: counter(step);
+  position: relative;
+  width: 58px;
+  height: 58px;
+  margin: 0 auto 20px;
+  border: 2px solid var(--sun);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--sand);
+  font: 600 24px var(--font-display);
+  color: var(--teal-dark);
+}
+.step h3 { margin: 0 0 8px; font-size: 20px; font-weight: 600; }
+.step p { margin: 0; font-size: 13.5px; line-height: 1.75; color: #6b7f7c; }
+
+.about-cta { padding-bottom: 90px; }
+.about-faq { padding: 80px 0; background: #fff; }
+
+@media (max-width: 980px) {
+  .process-steps { grid-template-columns: repeat(2, 1fr); gap: 36px 22px; }
+  .process-steps::before { display: none; }
+}
+@media (max-width: 480px) {
+  .process-steps { grid-template-columns: 1fr; }
+}

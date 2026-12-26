@@ -1,0 +1,162 @@
+/* =========================================================
+   gallery.css — gallery.html only
+   ========================================================= */
+
+.gallery-hero {
+  background-image: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1800&q=85");
+}
+
+.gallery-wrap {
+  padding-top: 55px;
+  padding-bottom: 95px;
+}
+
+/* masonry-style columns: photos keep their natural height */
+.gallery-grid {
+  columns: 3;
+  column-gap: 16px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  display: block;
+  margin-bottom: 16px;
+  border-radius: var(--radius);
+  cursor: zoom-in;
+  break-inside: avoid;
+  transition: transform .4s, filter .4s, box-shadow .4s;
+}
+
+.image-note {
+  margin-top: 35px;
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+  color: var(--ink-faint);
+}
+
+/* ---------- Lightbox ---------- */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: grid;
+  place-items: center;
+  padding: 30px;
+  background: rgba(5, 25, 30, .92);
+  cursor: zoom-out;
+}
+
+.lightbox img {
+  max-width: min(1100px, 100%);
+  max-height: 88vh;
+  border-radius: 10px;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, .5);
+  animation: popIn .3s ease;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 18px;
+  right: 24px;
+  border: 0;
+  background: none;
+  color: #fff;
+  font-size: 40px;
+  cursor: pointer;
+}
+
+@media (max-width: 760px) {
+  .gallery-grid { columns: 2; column-gap: 10px; }
+  .gallery-grid img { margin-bottom: 10px; }
+}
+
+@media (max-width: 480px) {
+  .gallery-grid { columns: 1; }
+}
+
+
+/* =========================================================
+   Gallery filters, captions and lightbox arrows
+   ========================================================= */
+
+.gallery-tools {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 34px;
+}
+
+/* figures replace the bare <img> tiles */
+.gallery-grid figure {
+  position: relative;
+  margin: 0 0 16px;
+  overflow: hidden;
+  border-radius: var(--radius);
+  break-inside: avoid;
+  cursor: zoom-in;
+  transition: box-shadow .4s;
+}
+.gallery-grid figure[hidden] { display: none; }
+.gallery-grid figure img {
+  margin: 0;
+  border-radius: 0;
+  transition: transform .6s, filter .4s;
+}
+.gallery-grid figure:hover { box-shadow: var(--shadow-lift); }
+.gallery-grid figure:hover img { transform: scale(1.06); filter: saturate(1.2); }
+
+.gallery-grid figcaption {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 40px 18px 15px;
+  background: linear-gradient(transparent, rgba(7, 40, 47, .8));
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity .3s, transform .3s;
+}
+.gallery-grid figure:hover figcaption,
+.gallery-grid figure:focus-visible figcaption { opacity: 1; transform: none; }
+.gallery-grid figure:focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; }
+
+/* the old img nth-child sizing is replaced by figure sizing */
+.gallery-grid figure:nth-child(3n+1) img { aspect-ratio: 4 / 3; object-fit: cover; }
+.gallery-grid figure:nth-child(3n+2) img { aspect-ratio: 3 / 4; object-fit: cover; }
+.gallery-grid figure:nth-child(3n) img   { aspect-ratio: 1 / 1; object-fit: cover; }
+.gallery-grid figure:hover img { transform: scale(1.06); }
+
+.lightbox { flex-direction: column; }
+.lightbox-caption { margin-top: 14px; color: #d9f1e8; font-size: 14px; text-align: center; }
+
+.lightbox-nav {
+  position: absolute;
+  top: 50%;
+  width: 52px;
+  height: 52px;
+  transform: translateY(-50%);
+  border: 1px solid rgba(255, 255, 255, .35);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, .08);
+  color: #fff;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background .2s;
+}
+.lightbox-nav:hover { background: rgba(255, 255, 255, .22); }
+.lightbox-nav.prev { left: 24px; }
+.lightbox-nav.next { right: 24px; }
+.lightbox { display: flex; align-items: center; justify-content: center; }
+.lightbox[hidden] { display: none; }
+
+@media (max-width: 760px) {
+  .gallery-grid figure { margin-bottom: 10px; }
+  .lightbox-nav { top: auto; bottom: 28px; transform: none; }
+  .lightbox-nav.prev { left: calc(50% - 64px); }
+  .lightbox-nav.next { right: calc(50% - 64px); }
+  .gallery-grid figcaption { opacity: 1; transform: none; font-size: 11px; padding: 28px 12px 10px; }
+}

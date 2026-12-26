@@ -1,0 +1,9 @@
+/* =========================================================
+   west.css — west.html only (zone.css holds the shared layout)
+   ========================================================= */
+
+:root { --accent: #d9604a; }
+
+.west-hero {
+  background-image: url("https://images.unsplash.com/photo-1473116763249-2ffaa01cf1cb?auto=format&fit=crop&w=1800&q=85");
+}

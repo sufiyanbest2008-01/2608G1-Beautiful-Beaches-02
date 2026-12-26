@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="BeautyOfBeaches — discover beautiful beaches around the world by region.">
+  <title>South Coasts | BeautyOfBeaches</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <meta name="theme-color" content="#124d52">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- shared styles first, then this page's own styles -->
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/zone.css">
+  <link rel="stylesheet" href="css/south.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="BeautyOfBeaches home">
+      <span class="brand-mark"><img src="images/logo-mark.svg" alt="" width="36" height="40"></span>
+      <span>Beauty<span class="brand-light">Of</span>Beaches</span>
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="north.html" class="nav-link">North</a>
+      <a href="south.html" class="nav-link active">South</a>
+      <a href="east.html" class="nav-link">East</a>
+      <a href="west.html" class="nav-link">West</a>
+      <a href="gallery.html" class="nav-link">Gallery</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="header-right">
+      <span class="visitor">
+        <span class="visitor-dot"></span>
+        <b id="visitorCount">1,284</b>
+        <small>visitors</small>
+      </span>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-hero south-hero">
+      <div class="wrap">
+        <span class="eyebrow light">02 / SOUTHERN COASTS</span>
+        <h1>Sun-soaked<br><em>paradise.</em></h1>
+        <p>Warm waters, golden sands and laid-back coastal living.</p>
+      </div>
+    </section>
+
+    <section class="wrap zone-content">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">COASTAL COLLECTION</span>
+          <h2>Explore the <em>South</em></h2>
+        </div>
+        <span class="count">03 DESTINATIONS</span>
+      </div>
+
+      <div class="destination-grid">
+          <article class="destination">
+            <div class="destination-img"><img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=85" alt="Tropical beach and ocean" loading="lazy"></div>
+            <div class="destination-body">
+              <span>AUSTRALIA</span>
+              <h3>Whitehaven Beach</h3>
+              <p>Famous for brilliant white silica sand and swirling shades of blue in the Whitsundays.</p>
+              <button class="detail-btn" data-beach="Whitehaven Beach|Australia|Located in the Whitsunday Islands, Whitehaven is celebrated for its brilliant white silica sand and Hill Inlet's shifting patterns of turquoise water.">View details <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+          </article>
+          <article class="destination">
+            <div class="destination-img"><img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=900&q=85" alt="Beach with palms and clear sea" loading="lazy"></div>
+            <div class="destination-body">
+              <span>SOUTH AFRICA</span>
+              <h3>Camps Bay</h3>
+              <p>A lively Cape Town beach with a broad sandy shore and the Twelve Apostles mountains behind it.</p>
+              <button class="detail-btn" data-beach="Camps Bay|South Africa|A popular Cape Town beach with a lively promenade, sunset views and the Twelve Apostles mountain range as a dramatic backdrop.">View details <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+          </article>
+          <article class="destination">
+            <div class="destination-img"><img src="https://images.unsplash.com/photo-1530789253388-582c481c54b0?auto=format&fit=crop&w=900&q=85" alt="Tropical island shoreline" loading="lazy"></div>
+            <div class="destination-body">
+              <span>NEW ZEALAND</span>
+              <h3>Cathedral Cove</h3>
+              <p>A spectacular coastal reserve with a natural rock arch, clear water and walking trails.</p>
+              <button class="detail-btn" data-beach="Cathedral Cove|New Zealand|A beautiful Coromandel coastal reserve known for its natural rock arch, clear water and scenic walking tracks. Check local access notices before visiting.">View details <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+          </article>
+      </div>
+
+      <a class="next-zone" href="east.html">Next zone: <b>East</b> <i class="fa-solid fa-arrow-right"></i></a>
+    </section>
+    <section class="zone-extra reveal">
+      <div class="wrap">
+        <div class="section-intro">
+          <span class="eyebrow">AT A GLANCE</span>
+          <h2>South zone <em>essentials</em></h2>
+          <p>Australia, South Africa and New Zealand bring wide-open sands and sculpted rock. Sun-smart habits matter here.</p>
+        </div>
+        <div class="info-cards" style="--cols:4"><article class="info-card"><i class="fa-solid fa-calendar-days"></i><span class="label">BEST TIME</span><h3>December to February</h3><p>The southern-hemisphere summer brings the warmest, sunniest beach days.</p></article><article class="info-card"><i class="fa-solid fa-water"></i><span class="label">WATER &amp; WEATHER</span><h3>Varies by coast</h3><p>From warm tropical shallows to bracing Atlantic currents &mdash; check local conditions first.</p></article><article class="info-card"><i class="fa-solid fa-umbrella-beach"></i><span class="label">KNOWN FOR</span><h3>Wide-open beaches</h3><p>Brilliant white sand, mountain-backed bays and natural rock arches.</p></article><article class="info-card"><i class="fa-solid fa-sun"></i><span class="label">PACK</span><h3>Serious sun cover</h3><p>UV can be intense: a wide-brim hat, high-SPF sunscreen and a rash vest.</p></article></div>
+      </div>
+    </section>
+
+    <section class="zone-extra alt reveal">
+      <div class="wrap visit-layout">
+        <div class="visit-photo" style="background-image:url('https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=85')" role="img" aria-label="South zone coastline"><span>SOUTH ZONE</span></div>
+        <div>
+          <div class="section-intro" style="margin-bottom:28px">
+            <span class="eyebrow">PLAN YOUR VISIT</span>
+            <h2>Three tips for the <em>South</em></h2>
+          </div>
+          <ol class="tip-list"><li><b>Swim between the flags</b><span>Where lifeguards patrol, swim in the marked area and follow their advice about currents and conditions.</span></li><li><b>Check seasonal marine hazards</b><span>In warmer months some tropical coasts have stinging jellyfish. Follow local advisories and use stinger suits where recommended.</span></li><li><b>Confirm access before you go</b><span>Paths, tides and conservation rules can affect access to places like Cathedral Cove. Check the latest local information.</span></li></ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="zone-extra reveal">
+      <div class="wrap">
+        <div class="section-intro">
+          <span class="eyebrow">KEEP EXPLORING</span>
+          <h2>Other <em>zones</em></h2>
+        </div>
+        <div class="other-zones"><a class="zone-link" href="north.html" style="--tint:#2b7bb5"><small>EXPLORE</small><h3>North zone</h3><p>Rugged shores &amp; cool-water escapes</p><i class="fa-solid fa-arrow-right"></i></a><a class="zone-link" href="east.html" style="--tint:#168b84"><small>EXPLORE</small><h3>East zone</h3><p>Island gems &amp; vibrant reefs</p><i class="fa-solid fa-arrow-right"></i></a><a class="zone-link" href="west.html" style="--tint:#d9604a"><small>EXPLORE</small><h3>West zone</h3><p>Cliffs, coves &amp; sunset beaches</p><i class="fa-solid fa-arrow-right"></i></a></div>
+      </div>
+    </section>
+
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <h3>Beauty-Of-Beaches</h3>
+          <p>Discover the beauty of Pakistan's coastline. Explore beaches, coastal destinations and responsible travel information.</p>
+        </div>
+        <nav class="footer-col" aria-label="Explore">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="travel-guides.html">Travel Guides</a></li>
+            <li><a href="sitemap.html">Site Map</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Zones">
+          <h3>Zones</h3>
+          <ul>
+            <li><a href="east.html">East Zone</a></li>
+            <li><a href="north.html">North Zone</a></li>
+            <li><a href="west.html">West Zone</a></li>
+            <li><a href="south.html">South Zone</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <small>&copy; <span id="year"></span> Beauty-Of-Beaches. All Rights Reserved.</small>
+      </div>
+    </div>
+  </footer>
+
+  <div class="ticker">
+    <div class="ticker-track" id="tickerText">🌊 BEAUTY OF BEACHES · DISCOVER · EXPLORE · PROTECT OUR OCEANS · </div>
+  </div>
+
+  <!-- Chat assistant -->
+  <button class="chat-fab" id="chatFab" aria-label="Open beach assistant" aria-expanded="false">
+    <i class="fa-solid fa-comment-dots"></i>
+  </button>
+
+  <aside class="chat-widget" id="chatWidget" aria-label="Beach assistant" hidden>
+    <div class="chat-header">
+      <div class="bot-avatar"><i class="fa-solid fa-umbrella-beach"></i></div>
+      <div>
+        <b>Beach Buddy</b>
+        <small>BeautyOfBeaches assistant</small>
+      </div>
+      <button id="chatClose" aria-label="Close chat">×</button>
+    </div>
+
+    <div class="chat-body" id="chatBody">
+      <div class="bot-bubble">Hey beach lover! 🌴 I'm Beach Buddy. Ask me about beach zones, destinations, travel tips or this website.</div>
+      <div class="quick-questions">
+        <button>Show me beach zones</button>
+        <button>Travel tips</button>
+        <button>How can I give feedback?</button>
+      </div>
+    </div>
+
+    <form class="chat-input" id="chatForm">
+      <input id="chatMessage" placeholder="Ask me anything..." autocomplete="off" aria-label="Your message">
+      <button aria-label="Send"><i class="fa-solid fa-paper-plane"></i></button>
+    </form>
+  </aside>
+
+  <!-- Beach details popup -->
+  <div class="modal" id="detailModal" hidden>
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+      <span class="eyebrow" id="modalPlace"></span>
+      <h2 id="modalTitle"></h2>
+      <p id="modalDescription"></p>
+      <div class="download-actions"><button class="btn btn-dark" id="downloadDetails" type="button">Download PDF <i class="fa-solid fa-file-pdf"></i></button><button class="btn btn-dark" id="downloadDoc" type="button">Download DOC <i class="fa-solid fa-file-word"></i></button></div>
+      <p class="modal-hint">Download a PDF guide or a Word-compatible DOC document for this beach.</p>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="js/zone.js"></script>
+</body>
+
+</html>

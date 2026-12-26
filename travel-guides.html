@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Beach travel guides: packing checklist, beach flag meanings, best months by zone and a beach-smart pledge.">
+  <title>Travel Guides | BeautyOfBeaches</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <meta name="theme-color" content="#124d52">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- shared styles first, then this page's own styles -->
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/guides.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="BeautyOfBeaches home">
+      <span class="brand-mark"><img src="images/logo-mark.svg" alt="" width="36" height="40"></span>
+      <span>Beauty<span class="brand-light">Of</span>Beaches</span>
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="north.html" class="nav-link">North</a>
+      <a href="south.html" class="nav-link">South</a>
+      <a href="east.html" class="nav-link">East</a>
+      <a href="west.html" class="nav-link">West</a>
+      <a href="gallery.html" class="nav-link">Gallery</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="header-right">
+      <span class="visitor">
+        <span class="visitor-dot"></span>
+        <b id="visitorCount">1,284</b>
+        <small>visitors</small>
+      </span>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero guides-hero">
+      <div class="wrap">
+        <span class="eyebrow light">TRAVEL GUIDES</span>
+        <h1>Travel smart,<br><em>swim safe.</em></h1>
+        <p>Practical, friendly advice for planning a beach trip that is good for you and good for the coast.</p>
+      </div>
+    </section>
+
+    <section class="guides-block">
+      <div class="wrap reveal">
+        <div class="section-intro">
+          <span class="eyebrow">THE BASICS</span>
+          <h2>Four habits for <em>every beach</em></h2>
+          <p>Whichever zone you choose, these simple habits make the trip safer and kinder to the coast.</p>
+        </div>
+        <div class="info-cards" style="--cols:4"><article class="info-card"><i class="fa-solid fa-clipboard-check"></i><span class="label">BEFORE YOU GO</span><h3>Check the conditions</h3><p>Look up the weather, tide times and any local safety notices for the exact beach you plan to visit.</p></article><article class="info-card"><i class="fa-solid fa-umbrella-beach"></i><span class="label">ON THE SAND</span><h3>Be sun-smart</h3><p>Seek shade at midday, reapply sunscreen often and drink plenty of water.</p></article><article class="info-card"><i class="fa-solid fa-person-swimming"></i><span class="label">IN THE WATER</span><h3>Swim with care</h3><p>Choose patrolled areas, never swim alone and keep children within arm&rsquo;s reach.</p></article><article class="info-card"><i class="fa-solid fa-recycle"></i><span class="label">LEAVE NO TRACE</span><h3>Take it all home</h3><p>Carry out every piece of rubbish and leave shells, stones and plants where you found them.</p></article></div>
+      </div>
+    </section>
+
+    <section class="guides-block white" id="packing">
+      <div class="wrap reveal">
+        <div class="section-intro">
+          <span class="eyebrow">PACKING CHECKLIST</span>
+          <h2>Pack once, <em>pack right</em></h2>
+          <p>Tick items off as you pack. Your progress is remembered on this device.</p>
+        </div>
+        <div class="pack-layout">
+          <aside class="pack-summary">
+            <h3>Your beach bag</h3>
+            <p>Everything you need for a comfortable, low-impact day by the sea.</p>
+            <div class="progress" role="progressbar" aria-label="Packing progress" aria-valuemin="0" aria-valuemax="100"><div id="packBar"></div></div>
+            <div class="progress-text"><span id="packText">0 packed</span><span id="packPercent">0%</span></div>
+            <button type="button" class="btn btn-sun" id="packPrint"><i class="fa-solid fa-download"></i> Download list</button>
+            <button type="button" class="btn btn-ghost" id="packReset" style="margin-top:10px">Reset checklist</button>
+          </aside>
+          <div class="pack-groups" id="packGroups"><div class="pack-group"><h3><i class="fa-solid fa-suitcase"></i> Essentials</h3><label class="check"><input type="checkbox" value="Photo ID and travel documents"><span class="box"><i class="fa-solid fa-check"></i></span><span class="check-label">Photo ID and travel documents</span></label><label class="check"><input type="checkbox" value="Phone, charger and power bank"><span class="box"><i class="fa-solid fa-check"></i></span><span class="check-label">Phone, charger and power bank</span></label><label class="check"><input type="checkbox" value="Cash and a bank card"><span class="box"><i class="fa-solid fa-check"></i></span><span class="check-label">Cash and a bank card</span></label><label class="check"><input type="checkbox" value="Water bottle (refillable)"><span class="box"><i class="fa-solid fa-check"></i></span><span class="check-label">Water bottle (refillable)</span></label><label class="check"><input type="checkbox" value="Small first-aid kit"><span class="box"><i class="fa-solid fa-check"></i></span><span class="check-label">Small first-aid kit</span></label></div><div class="pack-group"><h3><i class="fa-solid fa-sun"></i> Sun &amp; skin</h3><label class="check"><input type="checkbox" value="Broad-spectrum sunscreen"><span class="box"><i class="fa-solid fa-check"></i></span><span class="check-label">Broad-spectrum sunscreen</span></label><label class="check"><input type="checkbox" value="Reef-safe sunscreen"><span class="box"><i class="fa-solid fa-check"></i></span><span class="check-label">Reef-safe sunscreen</span></label><label class="check"><input type="checkbox" value="Wide-brim hat"><span class="box"><i class="fa-solid fa-check"></i></span><span class="check-label">Wide-brim hat</span></label><label class="check"><input type="checkbox" value="Sunglasses with UV protection"><span class="box"><i class="fa-solid fa-check"></i></span><span class="check-label">Sunglasses with UV protection</span></label><label class="check"><input type="checkbox" value="After-sun lotion or aloe"><span class="box"><i class="fa-solid fa-check"></i></span><span class="check-label">After-sun lotion or aloe</span></label></div><div class="pack-group"><h3><i class="fa-solid fa-umbrella-beach"></i> Comfort</h3><label class="check"><input type="checkbox" value="Swimwear and a spare set"><span class="box"><i class="fa-solid fa-check"></i></span><span class="check-label">Swimwear and a spare set</span></label><label class="check"><input type="checkbox" value="Quick-dry towel"><span class="box"><i class="fa-solid fa-check"></i></span><span class="check-label">Quick-dry towel</span></label><label class="check"><input type="checkbox" value="Flip-flops or water shoes"><span class="box"><i class="fa-solid fa-check"></i></span><span class="check-label">Flip-flops or water shoes</span></label><label class="check"><input type="checkbox" value="Light cover-up or shirt"><span class="box"><i class="fa-solid fa-check"></i></span><span class="check-label">Light cover-up or shirt</span></label><label class="check"><input type="checkbox" value="Dry bag for valuables"><span class="box"><i class="fa-solid fa-check"></i></span><span class="check-label">Dry bag for valuables</span></label></div><div class="pack-group"><h3><i class="fa-solid fa-recycle"></i> Eco kit</h3><label class="check"><input type="checkbox" value="Reusable bag for rubbish"><span class="box"><i class="fa-solid fa-check"></i></span><span class="check-label">Reusable bag for rubbish</span></label><label class="check"><input type="checkbox" value="Reusable cutlery or snack box"><span class="box"><i class="fa-solid fa-check"></i></span><span class="check-label">Reusable cutlery or snack box</span></label><label class="check"><input type="checkbox" value="Biodegradable wipes"><span class="box"><i class="fa-solid fa-check"></i></span><span class="check-label">Biodegradable wipes</span></label><label class="check"><input type="checkbox" value="Reef-safe bug repellent"><span class="box"><i class="fa-solid fa-check"></i></span><span class="check-label">Reef-safe bug repellent</span></label><label class="check"><input type="checkbox" value="Binoculars or a field guide"><span class="box"><i class="fa-solid fa-check"></i></span><span class="check-label">Binoculars or a field guide</span></label></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="guides-block" id="flags">
+      <div class="wrap reveal">
+        <div class="section-intro">
+          <span class="eyebrow">BEACH FLAGS</span>
+          <h2>What the <em>flags</em> mean</h2>
+          <p>Many patrolled beaches use coloured flags to show conditions at a glance.</p>
+        </div>
+        <div class="flags"><article class="flag-card"><div class="flag " style="--flag:#2fa66a"></div><h3>Green</h3><p>Calm conditions. Low hazard, but still use common sense.</p></article><article class="flag-card"><div class="flag " style="--flag:#f2c04b"></div><h3>Yellow</h3><p>Medium hazard. Moderate surf or currents &mdash; take extra care.</p></article><article class="flag-card"><div class="flag " style="--flag:#d9453a"></div><h3>Red</h3><p>High hazard. Strong surf or currents &mdash; avoid swimming.</p></article><article class="flag-card"><div class="flag double" style="--flag:#d9453a"></div><h3>Double red</h3><p>Water closed to the public. Stay out of the sea.</p></article><article class="flag-card"><div class="flag " style="--flag:#8a4fb3"></div><h3>Purple</h3><p>Dangerous marine life present, such as jellyfish.</p></article></div>
+        <p class="flag-note">Flag systems differ between countries and beaches. Always follow local signs and lifeguard instructions.</p>
+      </div>
+    </section>
+
+    <section class="guides-block white" id="cheatsheet">
+      <div class="wrap reveal">
+        <div class="section-intro">
+          <span class="eyebrow">ZONE CHEAT-SHEET</span>
+          <h2>The four zones <em>at a glance</em></h2>
+          <p>A general guide only &mdash; conditions change from year to year and beach to beach.</p>
+        </div>
+        <div class="table-scroll">
+          <table class="zone-table">
+            <thead><tr><th>ZONE</th><th>BEST MONTHS</th><th>EXPECT</th><th>WATCH OUT FOR</th></tr></thead>
+            <tbody><tr><td><a href="north.html" style="--dot:#2b7bb5">North</a></td><td>June &ndash; August</td><td>Cool seas, long summer days, changeable weather</td><td>Sudden waves, cold water, fast-changing weather</td></tr><tr><td><a href="south.html" style="--dot:#d98a1f">South</a></td><td>December &ndash; February</td><td>Warm sunny beach days, wide sandy bays</td><td>Strong UV, surf and currents, seasonal marine life</td></tr><tr><td><a href="east.html" style="--dot:#168b84">East</a></td><td>November &ndash; April</td><td>Warm clear water, reefs and island scenery</td><td>Typhoon and monsoon seasons, boat-weather delays</td></tr><tr><td><a href="west.html" style="--dot:#d9604a">West</a></td><td>May &ndash; September</td><td>Warm settled weather, cliffs and coves</td><td>Crowds, road or ferry delays, unstable cliff edges</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="guides-block" id="pledge">
+      <div class="wrap pledge-layout reveal">
+        <div>
+          <span class="eyebrow">BEACH-SMART PLEDGE</span>
+          <div class="section-intro" style="margin-bottom:22px"><h2>Make a <em>promise</em> to the shore</h2><p>Five small promises that protect beaches for everyone who visits next.</p></div>
+          <div class="pledge-badge" id="pledgeBadge"><img src="images/logo-mark.svg" alt=""><div><b>Beach Guardian</b><span id="pledgeStatus"></span></div></div>
+        </div>
+        <div class="pledge-list" id="pledgeList"><label class="check"><input type="checkbox" value="I will take all my rubbish home"><span class="box"><i class="fa-solid fa-check"></i></span><span class="check-label">I will take all my rubbish home</span></label><label class="check"><input type="checkbox" value="I will keep off dunes and nesting areas"><span class="box"><i class="fa-solid fa-check"></i></span><span class="check-label">I will keep off dunes and nesting areas</span></label><label class="check"><input type="checkbox" value="I will use reef-safe sun protection"><span class="box"><i class="fa-solid fa-check"></i></span><span class="check-label">I will use reef-safe sun protection</span></label><label class="check"><input type="checkbox" value="I will admire wildlife from a distance"><span class="box"><i class="fa-solid fa-check"></i></span><span class="check-label">I will admire wildlife from a distance</span></label><label class="check"><input type="checkbox" value="I will check conditions and obey safety signs"><span class="box"><i class="fa-solid fa-check"></i></span><span class="check-label">I will check conditions and obey safety signs</span></label></div>
+      </div>
+    </section>
+
+    <section class="guides-block white">
+      <div class="wrap reveal">
+        <div class="section-intro center"><span class="eyebrow">TRAVEL FAQ</span><h2>Handy <em>answers</em></h2></div>
+        <div class="faq">
+<details><summary>What should I do if I get caught in a rip current?</summary><p>Stay calm and don&rsquo;t fight the current. Float or swim parallel to the shore until you are out of it, then swim back at an angle. Signal for help if you can.</p></details>
+<details><summary>Is it safe to swim right after eating?</summary><p>There is no need to wait long, but avoid swimming after a very heavy meal or alcohol, and always take extra care in rough water.</p></details>
+<details><summary>How do I protect coral when snorkelling?</summary><p>Look but don&rsquo;t touch, keep your fins well above the reef, and use reef-safe sunscreen or a rash vest instead of heavy lotions.</p></details>
+<details><summary>Can I take shells or sand home?</summary><p>In many places it is restricted or illegal, and it harms the beach ecosystem. Take photographs and leave everything where it is.</p></details>
+<details><summary>What if the weather turns?</summary><p>Leave the water at the first sign of thunder, strong wind or sudden changes in waves. Move away from cliffs and exposed edges.</p></details>
+</div>
+      </div>
+    </section>
+
+    <section class="guides-block" style="padding-top:20px">
+      <div class="wrap"><div class="cta-band reveal"><div><h2>Still have a <em>question?</em></h2><p>Ask Beach Buddy in the chat button, or send our team a message and we&rsquo;ll point you in the right direction.</p></div><a class="btn btn-sun" href="contact.html">Contact us <i class="fa-solid fa-arrow-right"></i></a></div></div>
+    </section>
+</main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <h3>Beauty-Of-Beaches</h3>
+          <p>Discover the beauty of Pakistan's coastline. Explore beaches, coastal destinations and responsible travel information.</p>
+        </div>
+        <nav class="footer-col" aria-label="Explore">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="travel-guides.html">Travel Guides</a></li>
+            <li><a href="sitemap.html">Site Map</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Zones">
+          <h3>Zones</h3>
+          <ul>
+            <li><a href="east.html">East Zone</a></li>
+            <li><a href="north.html">North Zone</a></li>
+            <li><a href="west.html">West Zone</a></li>
+            <li><a href="south.html">South Zone</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <small>&copy; <span id="year"></span> Beauty-Of-Beaches. All Rights Reserved.</small>
+      </div>
+    </div>
+  </footer>
+
+  <div class="ticker">
+    <div class="ticker-track" id="tickerText">🌊 BEAUTY OF BEACHES · DISCOVER · EXPLORE · PROTECT OUR OCEANS · </div>
+  </div>
+
+  <!-- Chat assistant -->
+  <button class="chat-fab" id="chatFab" aria-label="Open beach assistant" aria-expanded="false">
+    <i class="fa-solid fa-comment-dots"></i>
+  </button>
+
+  <aside class="chat-widget" id="chatWidget" aria-label="Beach assistant" hidden>
+    <div class="chat-header">
+      <div class="bot-avatar"><i class="fa-solid fa-umbrella-beach"></i></div>
+      <div>
+        <b>Beach Buddy</b>
+        <small>BeautyOfBeaches assistant</small>
+      </div>
+      <button id="chatClose" aria-label="Close chat">×</button>
+    </div>
+
+    <div class="chat-body" id="chatBody">
+      <div class="bot-bubble">Hey beach lover! 🌴 I'm Beach Buddy. Ask me about beach zones, destinations, travel tips or this website.</div>
+      <div class="quick-questions">
+        <button>Show me beach zones</button>
+        <button>Travel tips</button>
+        <button>How can I give feedback?</button>
+      </div>
+    </div>
+
+    <form class="chat-input" id="chatForm">
+      <input id="chatMessage" placeholder="Ask me anything..." autocomplete="off" aria-label="Your message">
+      <button aria-label="Send"><i class="fa-solid fa-paper-plane"></i></button>
+    </form>
+  </aside>
+
+  <script src="js/main.js"></script>
+  <script src="js/guides.js"></script>
+</body>
+
+</html>
